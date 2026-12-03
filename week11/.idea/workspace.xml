@@ -2,19 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e36e3603-1fd0-4a16-ae4c-e9553895859e" name="변경" comment="week11 추가">
-      <change afterPath="$PROJECT_DIR$/InjectionSample/src/main/java/com/example/demo/example/Example.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/InjectionSample/src/main/java/com/example/demo/example/impl/ConstructorInjectionExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/InjectionSample/src/main/java/com/example/demo/example/impl/ConstructorInjectionOmitExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/InjectionSample/src/main/java/com/example/demo/example/impl/ConstructorInjectionOmitLombokExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/InjectionSample/src/main/java/com/example/demo/example/impl/FieldInjectionExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/InjectionSample/src/main/java/com/example/demo/example/impl/SetterInjectionExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/InjectionSample/src/main/java/com/example/demo/service/SomeService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JavaConfigSample/src/main/java/com/example/demo/config/AppConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JavaConfigSample/src/main/java/com/example/demo/service/impl/BusinessLogic.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JavaConfigSample/src/main/java/com/example/demo/service/impl/SampleLogicImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JavaConfigSample/src/main/java/com/example/demo/service/impl/TestLogicImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/JavaConfigSample/src/main/java/com/example/demo/JavaConfigSampleApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/JavaConfigSample/src/main/java/com/example/demo/JavaConfigSampleApplication.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
